@@ -377,7 +377,7 @@ add_library(upx_vendor_misa77 STATIC misc/misa77/compress_misa77_enc.cpp)
 set_property(TARGET upx_vendor_misa77 PROPERTY CXX_STANDARD 20)
 endif() # UPX_CONFIG_DISABLE_MISA77
 
-upx_add_glob_files(upx_SOURCES "src/*.cpp" "src/[cfu]*/*.cpp")
+upx_add_glob_files(upx_SOURCES "src/*.cpp" "src/[cfu]*/*.c*")
 add_executable(upx ${upx_SOURCES})
 if(NOT UPX_CONFIG_DISABLE_CXX_STANDARD)
     set_property(TARGET upx PROPERTY CXX_STANDARD 17)
